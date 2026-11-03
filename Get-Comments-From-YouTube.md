@@ -10,7 +10,7 @@
 ### معلومات المشروع
 
 - **اسم المشروع:** Get Comments From YouTube
-- **المطور:** Abdullah Alwi Alshateri
+- **المطور:** Abdullah Alawi Alshateri
 - **لغة البرمجة:** C#
 - **منصة الاستضافة:** GitHub
 - **نوع المشروع:** أداة برمجية لاستخراج تعليقات YouTube
